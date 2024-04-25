@@ -1,0 +1,74 @@
+This file contains message digests of all files listed in MANIFEST,
+signed via the Module::Signature module, version 0.88.
+
+To verify the content in this distribution, first make sure you have
+Module::Signature installed, then type:
+
+    % cpansign -v
+
+It will check each file's integrity, as well as the signature's
+validity.  If "==> Signature verified OK! <==" is not displayed,
+the distribution may already have been compromised, and you should
+not run its Makefile.PL or Build.PL.
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: RIPEMD160
+
+SHA256 e6687bd89aaf591e5f8043470da472f1c4c4b4ed31ded9d2c15c9e697abb7fba Changes
+SHA256 6a01c8ca9cc78d9c46a65d1b8ae61f1a37b77cdf5f0a4075d85ed227e0d1784b LICENSE
+SHA256 3eb0fad4d96269caec75c082f9904410934078f67db9781131862114b1acb1a3 MANIFEST
+SHA256 03a7b06c4a8ee1ee36711b830050ce660238d727e3d1fa5ee59c2653d2700cdb META.yml
+SHA256 cb7013d6d4b3df9f41694bc99cf973b4a1807d1dcbd2d23250c01e3d73cc3cef Makefile.PL
+SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 README
+SHA256 ad097aa8c044d9c818f332c4bdb9720e4672739adc53d0c037b573e61de9cecb Test.pm
+SHA256 3feeec2e790e5182d6232f2d64db87c6a334e3b9574595498a24193141e8a6ec Test/0_1_0.pm
+SHA256 270c05b597a53b6dc60436121d854517746b36a6b596051bef134f1c06dc9c01 Test/0_1_0/Result/Person.pm
+SHA256 e6f98a5967904cc49783ec7c7067a5265ddb53475257e804cea7f96c8de829cc Test/0_2_0.pm
+SHA256 0b36436b782334bc1ebb5c53430e45ba6e32bc665a4fbc327ce03012cf87dc13 Test/0_2_0/Result/Person.pm
+SHA256 67d139199c03b8bf8447a5a62f0d0b6dc1bd5bf6dbe04de6d21998c577823ed6 inc/Module/Install.pm
+SHA256 8bd506c33fb78f10f6451413e931ca23541fcc4eebe05fcb7c7c9577341223c4 inc/Module/Install/AuthorRequires.pm
+SHA256 1b5430a46a35142ef8914d8c745196fca825defc9dfa7e389299bf294613825e inc/Module/Install/AuthorTests.pm
+SHA256 6ebcc53a161dd5dc0aae69e4704575f2b00181901d768a82e26722a309cfdbe4 inc/Module/Install/Base.pm
+SHA256 d3f8c839d03fd21c197d05362dbb277cd7cadb15da6390d124b61e851f15146e inc/Module/Install/Can.pm
+SHA256 e9e72e18921c10c87bc4ea4c20af83e52015b9f5775d00ac64073042403717ca inc/Module/Install/Fetch.pm
+SHA256 a7a681bf2c9eee58a372cb642ffe42b0301d1200432ba8de9f7791cd1ecc9827 inc/Module/Install/Makefile.pm
+SHA256 aa887fa65a5eb6bbd1805706ce298b3f3cd55b353ecfd37aa7d35ae419331a49 inc/Module/Install/Metadata.pm
+SHA256 53825bc78e4c910b888160bc148c8bc211be58e02b99c8edcbf4854f95faa049 inc/Module/Install/ReadmeFromPod.pm
+SHA256 b0d80f32f3ac7d93202dc831046c55cff967832806ef2b76936aab54352a52ea inc/Module/Install/Share.pm
+SHA256 26b166ff62aacdb55317d1659f160aa4935097eea9810ea980e6d747206b5dc0 inc/Module/Install/Win32.pm
+SHA256 5f73a6851a91ea44e65b924f918743ad6e860620ad7a38a39d0295e0c5652a9f inc/Module/Install/WriteAll.pm
+SHA256 b3c27d1a08896536b826270b7641e40fdc0517d7f2d9492757b66ebc86fc4fd8 share/versions.txt
+SHA256 2ebcbba66bdacad10cea6bc9a614368ede2057fd6509653da666b62b31de653b t/Schema-Test-0_1_0-Result-Person/01-use.t
+SHA256 0205d90a26e2c923724712da7da15e7a65906e9629881aabf5294767992314d5 t/Schema-Test-0_1_0-Result-Person/02-version.t
+SHA256 370d6d211cb37d650aa1dffa9d7b1cde0cef87ba186903199c641369fcb7cee9 t/Schema-Test-0_1_0/01-use.t
+SHA256 062c299348c987225db9ae7f0228247c50cf8f587b1e189ab5d31fb102e448c3 t/Schema-Test-0_1_0/02-version.t
+SHA256 46a7eb37b8d932b6a572bbe1130df8e770c7a93437b92b38ba00f5b4de9abe19 t/Schema-Test-0_2_0-Result-Person/01-use.t
+SHA256 f23f5d425abddacf60fa3c07e75f84c8fa8cd32beac1f872f75a7c4fe037d220 t/Schema-Test-0_2_0-Result-Person/02-version.t
+SHA256 18bdf85af5ac5ab3c69f21f707805f7e339eb7ff38a44667d384051ee0f4dc79 t/Schema-Test-0_2_0/01-use.t
+SHA256 4e3029cffe141b3092cdd33de650d618f5d9ccddbc3ed20d8fcee4db49a656d7 t/Schema-Test-0_2_0/02-version.t
+SHA256 eee88c9734abe4468f94ecd88e0ecd6dcb9030d93b1efc5d9a3ed701492c9564 t/Schema-Test/01-use.t
+SHA256 58ea75b07d39d6a136bb60161056afc6710f7d5c77a57d98cac64ed6215da25c t/Schema-Test/02-version.t
+SHA256 1f138656487cbd26e89ee079d9e0ede41fbdd3c34aad8c89b2f1532cbc457761 xt/Schema-Test-0_1_0-Result-Person/01-pod_coverage.t
+SHA256 d52cb6affad6863e0506254a52aa39849ac0c69d05dd06cb141bd191bd7af9ee xt/Schema-Test-0_1_0-Result-Person/02-pod.t
+SHA256 d4c9db0ab09a8acd66499a6f61e85ff52cd618a9bafa9cd44a7bf3fa74235e1f xt/Schema-Test-0_1_0/01-pod_coverage.t
+SHA256 41715963cfa7722db46fe7b4db6fd1263945c646ae0e6f9cb88d9d8de06eed94 xt/Schema-Test-0_1_0/02-pod.t
+SHA256 023da8efbc91b372507148df8be028d3f477823c0bc38efdd3b854413803838c xt/Schema-Test-0_2_0-Result-Person/01-pod_coverage.t
+SHA256 503415f1c9bed034630bfd17f239d0ed95bce09fe0018a758e6bcebb47798d7b xt/Schema-Test-0_2_0-Result-Person/02-pod.t
+SHA256 ea4dc419436d1d270b4bd676b5e34a8dea085c5637ce8b37647aac8d086f81b8 xt/Schema-Test-0_2_0/01-pod_coverage.t
+SHA256 646f31a81c714e77c5777b85fbc35d7ec15e2dea183c0584b15060b62e726e73 xt/Schema-Test-0_2_0/02-pod.t
+SHA256 cb81ed6b99e5122ce32750f044471eb45826b23dc7ff3173982948bb16a11dd3 xt/Schema-Test/01-pod_coverage.t
+SHA256 e965329538e92fab1f12f59c3b811ea4f2eaaf3667ec7442d2833a9a9a488538 xt/Schema-Test/02-pod.t
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBAwAdFiEEbhzVZugfHqSVNvE7YSp92FNcjtAFAmYqBwwACgkQYSp92FNc
+jtBvzgv+I925tidSxcAY8WrG9LhxU/IBahCNBrY9Rz4vZOFFIH+yxFf9pIpRtcpf
+vFKIMMi27T7C61nYv/SjdKHQTdntGxOtTsyHjovUa3Xt2jWxw2c2qLCmwhHTRD7P
+Wg+bWvkWbIQU5Z7+vEsdkT5+j8SkQTYEDcGMv9BYXAetMETNNyv0v1DDXiuuZQ0K
+4jlAyLueW3bTbPZIgkBHwVVa1sK+dmRdRhGj+BF82gfoUEISFzdMHHIPtnBJ+q6w
+liTxk+hGQZanMZHVUAJqwmiYM0vDR9UIS8ugLOeRxW3/Zp1bLm+cqL0+uwKZo+ze
+n5kkrQxMRtzdOI2bz6DJNPkW0Qqv1HwbTEdwOmC2Fo4fmUdrSZLOnMOktnnxu00N
+nu3rIAFOEUUB81HYhjRysijD5TKimj4dJNyMNX2wH5ywn8d3tiSO2ds3PrDdclU7
+QTSbcyt8RT+gNP825VeuMQbXHMgmZ+HBAocWBeXGoswKF1CBnTnrfZRx/uA1NWGH
+Lm3gD2Qs
+=JBED
+-----END PGP SIGNATURE-----

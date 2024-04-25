@@ -17,6 +17,7 @@ MANIFEST			This list of files
 META.yml
 README
 share/versions.txt
+SIGNATURE
 t/Schema-Test-0_1_0-Result-Person/01-use.t
 t/Schema-Test-0_1_0-Result-Person/02-version.t
 t/Schema-Test-0_1_0/01-use.t
