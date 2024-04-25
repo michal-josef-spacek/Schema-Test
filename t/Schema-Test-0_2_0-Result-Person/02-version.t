@@ -6,4 +6,4 @@ use Test::More 'tests' => 2;
 use Test::NoWarnings;
 
 # Test.
-is($Schema::Test::0_2_0::Result::Person::VERSION, 0.01, 'Version.');
+is($Schema::Test::0_2_0::Result::Person::VERSION, 0.02, 'Version.');

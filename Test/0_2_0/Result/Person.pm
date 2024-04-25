@@ -4,7 +4,7 @@ use base qw(DBIx::Class::Core);
 use strict;
 use warnings;
 
-our $VERSION = 0.01;
+our $VERSION = 0.02;
 
 __PACKAGE__->load_components('InflateColumn::DateTime');
 __PACKAGE__->table('person');
