@@ -6,7 +6,6 @@ use warnings;
 
 our $VERSION = 0.02;
 
-__PACKAGE__->load_components('InflateColumn::DateTime');
 __PACKAGE__->table('person');
 __PACKAGE__->add_columns(
 	'person_id' => {
