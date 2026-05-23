@@ -21,6 +21,8 @@ share/versions.txt
 SIGNATURE
 t/Schema-Test-0_1_0-Result-Person/01-use.t
 t/Schema-Test-0_1_0-Result-Person/02-version.t
+t/Schema-Test-0_1_0-Result-Person/03-new.t
+t/Schema-Test-0_1_0-Result-Person/04-table.t
 t/Schema-Test-0_1_0/01-use.t
 t/Schema-Test-0_1_0/02-version.t
 t/Schema-Test-0_2_0-Result-Person/01-use.t
