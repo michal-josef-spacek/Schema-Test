@@ -1,5 +1,6 @@
 0.02
  - Add 0.3.0 version with new table address.
+ - Add doc.
  - Remove obsolete code.
  - Update copyright years.
  - Update to Module::Install@1.21.
