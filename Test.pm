@@ -6,7 +6,7 @@ use warnings;
 
 use File::Share ':all';
 
-our $VERSION = 0.02;
+our $VERSION = 0.03;
 
 sub _versions_file {
 	my $self = shift;
@@ -134,6 +134,6 @@ the same terms as Perl itself.
 
 =head1 VERSION
 
-0.02
+0.03
 
 =cut
